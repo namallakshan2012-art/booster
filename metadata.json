@@ -1,0 +1,6 @@
+{
+  "name": "EanzoXsensi",
+  "description": "Free Fire gaming booster with live FPS meter, sensitivity presets, device optimization, and quick launch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

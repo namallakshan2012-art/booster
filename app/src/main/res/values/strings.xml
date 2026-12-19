@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">EanzoXsensi</string>
+    <string name="brand_prefix">EANZO</string>
+    <string name="brand_accent">X</string>
+    <string name="brand_suffix">SENSI</string>
+    <string name="brand_tagline">FREE FIRE PERFORMANCE HUD</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_sensi">Sensi</string>
+    <string name="nav_telemetry">HUD</string>
+
+    <string name="status_ready">READY</string>
+    <string name="status_boosting">OPTIMIZING</string>
+    <string name="status_boosted">BOOSTED</string>
+
+    <string name="boost_action">BOOST</string>
+    <string name="boost_active">BOOSTED</string>
+    <string name="boost_hint">Tap to optimize cache, frame pacing &amp; focus mode</string>
+    <string name="boost_done_summary">Cache cleared • %1$d MB free • Focus active</string>
+
+    <string name="fps_label">LIVE FPS</string>
+    <string name="fps_unit">FPS</string>
+    <string name="frame_time_format">%1$.1f ms</string>
+    <string name="refresh_rate_format">%1$d Hz</string>
+    <string name="ram_label">RAM</string>
+    <string name="temp_label">TEMP</string>
+    <string name="battery_label">BATTERY</string>
+
+    <string name="open_free_fire">OPEN FREE FIRE</string>
+    <string name="open_free_fire_max">OPEN FREE FIRE MAX</string>
+    <string name="edition_ff">FF</string>
+    <string name="edition_ff_max">MAX</string>
+    <string name="install_prompt_title">Free Fire Not Found</string>
+    <string name="install_prompt_body">%1$s is not installed on this device yet. Open Google Play to install it, or switch editions.</string>
+    <string name="open_play_store">Open Play Store</string>
+    <string name="dismiss">Close</string>
+
+    <string name="sensi_section_title">SENSITIVITY SETTINGS</string>
+    <string name="sensi_view_all">Full Tuner</string>
+    <string name="sensi_copied">Sensitivity config copied to clipboard</string>
+    <string name="sensi_reset">Reset</string>
+    <string name="sensi_copy">Copy Config</string>
+    <string name="sensi_general">General</string>
+    <string name="sensi_red_dot">Red Dot</string>
+    <string name="sensi_scope_2x">2x Scope</string>
+    <string name="sensi_scope_4x">4x Scope</string>
+    <string name="sensi_sniper">Sniper Scope</string>
+    <string name="sensi_free_look">Free Look</string>
+    <string name="sensi_dpi">Recommended DPI</string>
+    <string name="sensi_fire_btn">Fire Button Size</string>
+
+    <string name="preset_balanced">Balanced</string>
+    <string name="preset_headshot">Headshot</string>
+    <string name="preset_onetap">One-Tap</string>
+    <string name="preset_sniper">Sniper</string>
+    <string name="preset_rush">Rush</string>
+    <string name="preset_custom">Custom</string>
+
+    <string name="hud_screen_title">DEVICE HUD</string>
+    <string name="hud_frame_graph">REAL-TIME FRAME RATE</string>
+    <string name="hud_memory_title">MEMORY ALLOCATION</string>
+    <string name="hud_focus_mode">Keep Screen Awake (Focus)</string>
+    <string name="hud_focus_desc">Prevents screen dimming while EanzoXsensi is open</string>
+    <string name="hud_target_fps">Target Refresh Profile</string>
+    <string name="hud_installed">Installed</string>
+    <string name="hud_not_installed">Not Installed</string>
+
+    <string name="cd_eanzox_logo">EanzoXsensi emblem logo</string>
+    <string name="cd_boost_button">Boost device performance for Free Fire</string>
+    <string name="cd_open_free_fire">Launch Free Fire</string>
+    <string name="cd_hero_background">Dark blue cyber arena background</string>
+    <string name="cd_copy_sensi">Copy sensitivity settings</string>
+    <string name="cd_reset_sensi">Reset sensitivity settings</string>
+    <string name="cd_fps_gauge">Live frames per second meter</string>
+</resources>

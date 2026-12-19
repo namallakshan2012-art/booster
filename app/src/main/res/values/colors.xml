@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="abyss_navy">#FF040B1A</color>
+    <color name="midnight_blue">#FF09142B</color>
+    <color name="electric_cyan">#FF00E5FF</color>
+    <color name="neon_azure">#FF2979FF</color>
+    <color name="ignition_orange">#FFFF5722</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
